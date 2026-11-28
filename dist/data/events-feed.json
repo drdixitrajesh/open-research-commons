@@ -1,25 +1,5 @@
 [
   {
-    "id": "directory-mps-47458",
-    "type": "event",
-    "title": "ESPOS: Investigating the effects of spatial and temporal dependence in mean-field dynamos (Jerry Wong)",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Max Planck Institute for Solar System Research",
-    "timezone": "Europe/Berlin",
-    "sourceUrl": "https://www.mps.mpg.de/events/47458/3974399",
-    "directory": true,
-    "eventType": "seminar",
-    "startDate": "2026-11-26",
-    "endDate": "2026-11-26",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "mode": "online",
-    "subjectCodes": [
-      "510108"
-    ]
-  },
-  {
     "id": "directory-mit-53982984825449",
     "type": "event",
     "eventType": "seminar",
@@ -405,6 +385,26 @@
     "subjectCodes": [
       "510906"
     ]
+  },
+  {
+    "id": "directory-stanford-54570582132912",
+    "type": "event",
+    "eventType": "workshop",
+    "title": "Wreath Making Workshop at the Farm",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "sourceUrl": "https://events.stanford.edu/event/wreath-making-workshop-at-the-farm",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "17:00",
+    "endTime": "19:00"
   },
   {
     "id": "directory-mit-54533226582145",
