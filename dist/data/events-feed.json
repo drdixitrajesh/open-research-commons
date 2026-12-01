@@ -451,6 +451,26 @@
     ]
   },
   {
+    "id": "directory-stanford-54656375107023",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Special Geophysics Seminar: Freysteinn Sigmundsson, \"Eruptions and rifting of Reykjanes Peninsula, Iceland, 2021-2025: Volcano-tectonic interaction and crustal deformation\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "sourceUrl": "https://events.stanford.edu/event/special-geophysics-seminar-freysteinn-sigmundsson-eruptions-and-rifting-of-reykjanes-peninsula-iceland-2021-2025-volcano-tectonic-interaction-and-crustal-deformation",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "15:30",
+    "endTime": "16:30"
+  },
+  {
     "id": "directory-mit-53974650696997",
     "type": "event",
     "eventType": "seminar",
@@ -843,6 +863,30 @@
     "mode": "online"
   },
   {
+    "id": "directory-mps-46736",
+    "type": "event",
+    "title": "S3 Seminar: Investigating high-speed outflows from a coronal hole with UV spectroscopy (Mario Roco Moraleda)",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Max Planck Institute for Solar System Research",
+    "timezone": "Europe/Berlin",
+    "sourceUrl": "https://www.mps.mpg.de/events/46736/3974399",
+    "directory": true,
+    "eventType": "seminar",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "startTime": "14:00",
+    "endTime": "14:40",
+    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
+    "mode": "inPerson",
+    "countryCode": "DE",
+    "country": "Germany",
+    "city": "Göttingen",
+    "subjectCodes": [
+      "510108"
+    ]
+  },
+  {
     "id": "directory-ucf-4215769",
     "type": "event",
     "title": "19th Annual Human Trafficking Awareness Conference",
@@ -911,30 +955,6 @@
     "city": "Orlando",
     "subjectCodes": [
       "3606"
-    ]
-  },
-  {
-    "id": "directory-mps-46736",
-    "type": "event",
-    "title": "S3 Seminar: Investigating high-speed outflows from a coronal hole with UV spectroscopy (Mario Roco Moraleda)",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Max Planck Institute for Solar System Research",
-    "timezone": "Europe/Berlin",
-    "sourceUrl": "https://www.mps.mpg.de/events/46736/3974399",
-    "directory": true,
-    "eventType": "seminar",
-    "startDate": "2027-01-27",
-    "endDate": "2027-01-27",
-    "startTime": "14:00",
-    "endTime": "14:40",
-    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
-    "mode": "inPerson",
-    "countryCode": "DE",
-    "country": "Germany",
-    "city": "Göttingen",
-    "subjectCodes": [
-      "510108"
     ]
   },
   {

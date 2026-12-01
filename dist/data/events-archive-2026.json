@@ -160,5 +160,100 @@
     "subjectCodes": [
       "510108"
     ]
+  },
+  {
+    "id": "directory-mit-53982984825449",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Algebraic Topology Seminar",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "sourceUrl": "https://calendar.mit.edu/event/algebraic-topology-seminar-4443",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "subjectCodes": [
+      "490412",
+      "490402"
+    ]
+  },
+  {
+    "id": "directory-stanford-53994065166097",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Biology Seminar Series - Peter Walter, PhD \"Targeting the Cell’s Stress Pathways for Therapeutic Benefit\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "sourceUrl": "https://events.stanford.edu/event/biology-seminar-series-peter-walter-phd-targeting-the-cells-stress-pathways-for-therapeutic-benefit",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Palo Alto",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "subjectCodes": [
+      "3101"
+    ]
+  },
+  {
+    "id": "directory-stanford-54550492605028",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "ESE Seminar - Boryann Liaw: \"Building Sustainable Artificial Intelligence-Guided Energy Systems from Fundamental Science\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "sourceUrl": "https://events.stanford.edu/event/ese-seminar-boryann-liaw-building-sustainable-artificial-intelligence-guided-energy-systems-from-fundamental-science",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "12:30",
+    "endTime": "13:20",
+    "subjectCodes": [
+      "4602",
+      "40"
+    ]
+  },
+  {
+    "id": "directory-mps-47020",
+    "type": "event",
+    "title": "PGS: Searching for Earth’s missing building materials in meteorites (Shengyu Tian)",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Max Planck Institute for Solar System Research",
+    "timezone": "Europe/Berlin",
+    "sourceUrl": "https://www.mps.mpg.de/events/47020/3974399",
+    "directory": true,
+    "eventType": "seminar",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "startTime": "13:00",
+    "endTime": "14:00",
+    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
+    "mode": "inPerson",
+    "countryCode": "DE",
+    "country": "Germany",
+    "city": "Göttingen",
+    "subjectCodes": [
+      "3703"
+    ]
   }
 ]
