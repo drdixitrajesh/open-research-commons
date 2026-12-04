@@ -567,5 +567,92 @@
     "timezone": "America/Los_Angeles",
     "startTime": "17:00",
     "endTime": "19:00"
+  },
+  {
+    "id": "directory-mit-54533226582145",
+    "type": "event",
+    "eventType": "workshop",
+    "title": "Hands-On AI Filmmaking Workshop",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "sourceUrl": "https://calendar.mit.edu/event/hands-on-ai-filmmaking-workshop",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "15:00",
+    "endTime": "17:00",
+    "subjectCodes": [
+      "360505",
+      "4602"
+    ]
+  },
+  {
+    "id": "directory-ucf-4175359",
+    "type": "event",
+    "title": "Publishing Your Undergraduate Research",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4175359/publishing-your-undergraduate-research/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "startTime": "09:30",
+    "endTime": "10:30",
+    "mode": "online",
+    "subjectCodes": [
+      "390303"
+    ]
+  },
+  {
+    "id": "directory-stanford-54656375107023",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Special Geophysics Seminar: Freysteinn Sigmundsson, \"Eruptions and rifting of Reykjanes Peninsula, Iceland, 2021-2025: Volcano-tectonic interaction and crustal deformation\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "sourceUrl": "https://events.stanford.edu/event/special-geophysics-seminar-freysteinn-sigmundsson-eruptions-and-rifting-of-reykjanes-peninsula-iceland-2021-2025-volcano-tectonic-interaction-and-crustal-deformation",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "15:30",
+    "endTime": "16:30"
+  },
+  {
+    "id": "directory-mit-53974650696997",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Symplectic Geometry Seminar",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "sourceUrl": "https://calendar.mit.edu/event/copy-of-symplectic-geometry-seminar",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "16:30",
+    "endTime": "17:30",
+    "subjectCodes": [
+      "490402"
+    ]
   }
 ]
