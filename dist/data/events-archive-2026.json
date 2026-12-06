@@ -702,5 +702,28 @@
       "52",
       "500406"
     ]
+  },
+  {
+    "id": "directory-stanford-53870838804293",
+    "type": "event",
+    "eventType": "workshop",
+    "title": "\"Tracing Mindfulness Back to Its Sources\": T. T. and W. F. Chao Workshop with Bhikkhunī Dhammadinnā and Paul Harrison",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "sourceUrl": "https://events.stanford.edu/event/tracing-mindfulness-back-to-its-sources-t-t-and-w-f-chao-workshop-with-bhikkhuni-dhammadinna-and-paul-harrison",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "subjectCodes": [
+      "500406"
+    ]
   }
 ]

@@ -1,53 +1,5 @@
 [
   {
-    "id": "directory-mit-54162055989031",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "ChemE Dept. Seminar: Dissipative Self-Assembly of Colloidal Suspensions in Microgravity",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "sourceUrl": "https://calendar.mit.edu/event/cheme-dept-seminar-dissipative-self-assembly-of-colloidal-suspensions-in-microgravity",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "subjectCodes": [
-      "4004",
-      "510405"
-    ]
-  },
-  {
-    "id": "directory-mit-54471138148327",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "McGovern Institute Special Seminar with ZiYoung Kang",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
-    "sourceUrl": "https://calendar.mit.edu/event/mcgovern-institute-special-seminar-with-ziyoung-kang",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "12:00",
-    "endTime": "13:00",
-    "subjectCodes": [
-      "52",
-      "500406"
-    ]
-  },
-  {
     "id": "directory-stanford-53870838804293",
     "type": "event",
     "eventType": "workshop",
