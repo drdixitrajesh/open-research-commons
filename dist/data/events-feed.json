@@ -1,28 +1,5 @@
 [
   {
-    "id": "directory-stanford-53870838804293",
-    "type": "event",
-    "eventType": "workshop",
-    "title": "\"Tracing Mindfulness Back to Its Sources\": T. T. and W. F. Chao Workshop with Bhikkhunī Dhammadinnā and Paul Harrison",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Stanford University",
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "sourceUrl": "https://events.stanford.edu/event/tracing-mindfulness-back-to-its-sources-t-t-and-w-f-chao-workshop-with-bhikkhuni-dhammadinna-and-paul-harrison",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Stanford",
-    "mode": "inPerson",
-    "timezone": "America/Los_Angeles",
-    "startTime": "09:00",
-    "endTime": "15:00",
-    "subjectCodes": [
-      "500406"
-    ]
-  },
-  {
     "id": "directory-mit-53982985332412",
     "type": "event",
     "eventType": "seminar",
@@ -381,6 +358,26 @@
     ]
   },
   {
+    "id": "directory-mit-54692466251081",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "CS3 IAP 2027 Seminar Series – Climate Models and Policy in Practice",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-19",
+    "sourceUrl": "https://calendar.mit.edu/event/Climate-Models-and-Policy-in-Practice",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "12:30",
+    "endTime": "16:00"
+  },
+  {
     "id": "directory-ucf-4209871",
     "type": "event",
     "title": "Community and Industry Partnerships for Innovation Research: CCIE Virtual Research Circle",
@@ -396,6 +393,26 @@
     "startTime": "12:00",
     "endTime": "13:00",
     "mode": "online"
+  },
+  {
+    "id": "directory-mit-54719510113693",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "CS3 IAP 2027 Seminar Series – Climate Models and Policy in Practice",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-20",
+    "sourceUrl": "https://calendar.mit.edu/event/Climate-Models-and-Policy-in-Practice",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "12:30",
+    "endTime": "16:00"
   },
   {
     "id": "directory-mps-46736",
@@ -508,6 +525,27 @@
     "timezone": "America/Los_Angeles",
     "startTime": "18:00",
     "endTime": "20:30"
+  },
+  {
+    "id": "directory-mps-46608",
+    "type": "event",
+    "title": "IMPRS Defense: Towards realistic modeling of dust evolution in planet-forming disks: A Monte Carlo approach (Vignesh Vaikundaraman)",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Max Planck Institute for Solar System Research",
+    "timezone": "Europe/Berlin",
+    "sourceUrl": "https://www.mps.mpg.de/events/46608/3974399",
+    "directory": true,
+    "eventType": "seminar",
+    "startDate": "2027-01-27",
+    "endDate": "2027-01-27",
+    "startTime": "13:00",
+    "endTime": "14:30",
+    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
+    "mode": "inPerson",
+    "countryCode": "DE",
+    "country": "Germany",
+    "city": "Göttingen"
   },
   {
     "id": "directory-ucf-4209870",
@@ -660,6 +698,26 @@
     "startTime": "12:00",
     "endTime": "13:00",
     "mode": "online"
+  },
+  {
+    "id": "directory-stanford-54718760512593",
+    "type": "event",
+    "eventType": "conference",
+    "title": "2027 UC Berkeley–Stanford African Studies Graduate Conference",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-03-05",
+    "endDate": "2027-03-05",
+    "sourceUrl": "https://events.stanford.edu/event/2027-uc-berkeleystanford-african-studies-graduate-conference",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "09:00",
+    "endTime": "18:00"
   },
   {
     "id": "directory-mit-54664703794071",
