@@ -836,5 +836,29 @@
     "subjectCodes": [
       "490404"
     ]
+  },
+  {
+    "id": "directory-stanford-54551038616750",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "eWEAR Seminar: AI-XR Co-Scientist",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "sourceUrl": "https://events.stanford.edu/event/ewear-seminar-ai-xr-co-scientist",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "hybrid",
+    "timezone": "America/Los_Angeles",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "subjectCodes": [
+      "4602",
+      "4607"
+    ]
   }
 ]

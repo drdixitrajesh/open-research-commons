@@ -1,116 +1,5 @@
 [
   {
-    "id": "directory-mit-53982985332412",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Algebraic Topology Seminar",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "sourceUrl": "https://calendar.mit.edu/event/algebraic-topology-seminar-6881",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "16:30",
-    "endTime": "17:30",
-    "subjectCodes": [
-      "490412",
-      "490402"
-    ]
-  },
-  {
-    "id": "directory-stanford-54065599199733",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Biology Seminar Series - Suliana Manley \"Compartmentalizing and connecting the mitochondrial collective\"",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Stanford University",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "sourceUrl": "https://events.stanford.edu/event/biology-seminar-series-suliana-manley-compartmentalizing-and-connecting-the-mitochondrial-collective",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Stanford",
-    "mode": "inPerson",
-    "timezone": "America/Los_Angeles",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "subjectCodes": [
-      "3101"
-    ]
-  },
-  {
-    "id": "directory-mit-54675087620630",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "MIT.nano Seminar: Advances in synthesis, deterministic exfoliation, and quantum applications of 2D transition metal dichalcogenides",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "sourceUrl": "https://calendar.mit.edu/event/mitnano-seminar-advances-in-synthesis-deterministic-exfoliation-and-quantum-applications-of-2d-transition-metal-dichalcogenides",
-    "directory": true,
-    "mode": "hybrid",
-    "timezone": "America/New_York",
-    "startTime": "15:00",
-    "endTime": "16:00"
-  },
-  {
-    "id": "directory-mps-47019",
-    "type": "event",
-    "title": "PGS: Forming the first planetesimals in the solar system at the water ice line (Nerea Gurrutxaga)",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Max Planck Institute for Solar System Research",
-    "timezone": "Europe/Berlin",
-    "sourceUrl": "https://www.mps.mpg.de/events/47019/3974399",
-    "directory": true,
-    "eventType": "seminar",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "startTime": "14:00",
-    "endTime": "15:00",
-    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
-    "mode": "inPerson",
-    "countryCode": "DE",
-    "country": "Germany",
-    "city": "Göttingen",
-    "subjectCodes": [
-      "510905"
-    ]
-  },
-  {
-    "id": "directory-mit-54595128526896",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Richard P. Stanley Seminar in Combinatorics",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "sourceUrl": "https://calendar.mit.edu/event/richard-p-stanley-seminar-in-combinatorics-7416",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "subjectCodes": [
-      "490404"
-    ]
-  },
-  {
     "id": "directory-stanford-54551038616750",
     "type": "event",
     "eventType": "seminar",
@@ -508,6 +397,26 @@
     "subjectCodes": [
       "3606"
     ]
+  },
+  {
+    "id": "directory-stanford-54728140653575",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "eWEAR Seminar: Physical AI for Wearables",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-01-25",
+    "endDate": "2027-01-25",
+    "sourceUrl": "https://events.stanford.edu/event/ewear-seminar-physical-ai-for-wearables",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "hybrid",
+    "timezone": "America/Los_Angeles",
+    "startTime": "12:30",
+    "endTime": "13:30"
   },
   {
     "id": "directory-stanford-54596302276194",
