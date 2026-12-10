@@ -860,5 +860,96 @@
       "4602",
       "4607"
     ]
+  },
+  {
+    "id": "directory-stanford-53861598502050",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "HAI Seminar with Angèle Christin in Conversation with Hannah Zeavin",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "sourceUrl": "https://events.stanford.edu/event/hai-seminar-with-angele-christin-in-conversation-with-hannah-zeavin",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "hybrid",
+    "timezone": "America/Los_Angeles",
+    "startTime": "12:00",
+    "endTime": "13:15",
+    "subjectCodes": [
+      "470102",
+      "470106"
+    ]
+  },
+  {
+    "id": "directory-mit-54611933522268",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Lie Groups Seminar",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "sourceUrl": "https://calendar.mit.edu/event/lie-groups-seminar-8276",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "subjectCodes": [
+      "490406"
+    ]
+  },
+  {
+    "id": "directory-mit-54664270761584",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Richard P. Stanley Seminar in Combinatorics",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "sourceUrl": "https://calendar.mit.edu/event/richard-p-stanley-seminar-in-combinatorics-4007",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Cambridge",
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "16:15",
+    "endTime": "17:15",
+    "subjectCodes": [
+      "490404"
+    ]
+  },
+  {
+    "id": "directory-ucf-4027653",
+    "type": "event",
+    "title": "SBA Workshop: Federal Surplus Property Program for 8(a) and Veteran-Owned Firms",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4027653/sba-workshop-federal-surplus-property-program-for-8a-and-veteran-owned-firms/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-09",
+    "startTime": "13:00",
+    "endTime": "16:00",
+    "venue": "National Entrepreneur Center: Venture Training Room",
+    "mode": "inPerson",
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Orlando"
   }
 ]

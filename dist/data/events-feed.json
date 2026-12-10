@@ -1,29 +1,5 @@
 [
   {
-    "id": "directory-stanford-54551038616750",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "eWEAR Seminar: AI-XR Co-Scientist",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Stanford University",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-08",
-    "sourceUrl": "https://events.stanford.edu/event/ewear-seminar-ai-xr-co-scientist",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Stanford",
-    "mode": "hybrid",
-    "timezone": "America/Los_Angeles",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "subjectCodes": [
-      "4602",
-      "4607"
-    ]
-  },
-  {
     "id": "directory-stanford-53861598502050",
     "type": "event",
     "eventType": "seminar",
@@ -375,6 +351,27 @@
     ]
   },
   {
+    "id": "directory-ucf-4265690",
+    "type": "event",
+    "title": "Get Started in Undergraduate Research",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4265690/get-started-in-undergraduate-research/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-22",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "venue": "Dixon Career Development Center Building (DCDC) #140, Room #121, 4123 Pictor Lane, Orlando, Florida 32816, United States ·: 121",
+    "mode": "hybrid",
+    "subjectCodes": [
+      "390303"
+    ]
+  },
+  {
     "id": "directory-ucf-4251809",
     "type": "event",
     "title": "RISO@SVAD: Risograph Basics Workshop",
@@ -457,6 +454,27 @@
     "city": "Göttingen"
   },
   {
+    "id": "directory-ucf-4265691",
+    "type": "event",
+    "title": "Get Started in Undergraduate Research",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4265691/get-started-in-undergraduate-research/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2027-02-03",
+    "endDate": "2027-02-03",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "venue": "Dixon Career Development Center Building (DCDC) #140, Room #121, 4123 Pictor Lane, Orlando, Florida 32816, United States ·: 121",
+    "mode": "hybrid",
+    "subjectCodes": [
+      "390303"
+    ]
+  },
+  {
     "id": "directory-ucf-4209870",
     "type": "event",
     "title": "Research Practice Partnerships: CCIE Virtual Research Circle",
@@ -489,6 +507,23 @@
     "timezone": "America/Los_Angeles",
     "startTime": "18:00",
     "endTime": "20:30"
+  },
+  {
+    "id": "directory-ucf-4265684",
+    "type": "event",
+    "title": "Summer Research Funding",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4265684/summer-research-funding/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2027-02-09",
+    "endDate": "2027-02-09",
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "mode": "online"
   },
   {
     "id": "directory-ucf-4209874",
@@ -529,6 +564,27 @@
     "subjectCodes": [
       "360601",
       "3602"
+    ]
+  },
+  {
+    "id": "directory-ucf-4265692",
+    "type": "event",
+    "title": "Get Started in Undergraduate Research",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4265692/get-started-in-undergraduate-research/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2027-02-18",
+    "endDate": "2027-02-18",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "venue": "Dixon Career Development Center Building (DCDC) #140, Room #121, 4123 Pictor Lane, Orlando, Florida 32816, United States ·: 121",
+    "mode": "hybrid",
+    "subjectCodes": [
+      "390303"
     ]
   },
   {
@@ -590,6 +646,26 @@
     "timezone": "America/New_York",
     "startTime": "08:00",
     "endTime": "18:00"
+  },
+  {
+    "id": "directory-ucf-4265686",
+    "type": "event",
+    "title": "Publishing Your Undergraduate Research",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4265686/publishing-your-undergraduate-research/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2027-02-26",
+    "endDate": "2027-02-26",
+    "startTime": "09:30",
+    "endTime": "10:30",
+    "mode": "online",
+    "subjectCodes": [
+      "390303"
+    ]
   },
   {
     "id": "directory-ucf-4209868",
@@ -790,24 +866,6 @@
       "321502",
       "3202"
     ]
-  },
-  {
-    "id": "directory-ucf-4232680",
-    "type": "event",
-    "title": "Industrial Affiliates Symposium 2027",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "University of Central Florida",
-    "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4232680/industrial-affiliates-symposium-2027/",
-    "directory": true,
-    "eventType": "symposium",
-    "startDate": "2027-03-25",
-    "endDate": "2027-03-26",
-    "startTime": "09:00",
-    "endTime": "17:00",
-    "venue": "FAIRWINDS Alumni Center",
-    "mode": "inPerson"
   },
   {
     "id": "directory-mit-54664732527479",
