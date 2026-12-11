@@ -1,96 +1,5 @@
 [
   {
-    "id": "directory-stanford-53861598502050",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "HAI Seminar with Angèle Christin in Conversation with Hannah Zeavin",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Stanford University",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "sourceUrl": "https://events.stanford.edu/event/hai-seminar-with-angele-christin-in-conversation-with-hannah-zeavin",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Stanford",
-    "mode": "hybrid",
-    "timezone": "America/Los_Angeles",
-    "startTime": "12:00",
-    "endTime": "13:15",
-    "subjectCodes": [
-      "470102",
-      "470106"
-    ]
-  },
-  {
-    "id": "directory-mit-54611933522268",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Lie Groups Seminar",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "sourceUrl": "https://calendar.mit.edu/event/lie-groups-seminar-8276",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "subjectCodes": [
-      "490406"
-    ]
-  },
-  {
-    "id": "directory-mit-54664270761584",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Richard P. Stanley Seminar in Combinatorics",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "sourceUrl": "https://calendar.mit.edu/event/richard-p-stanley-seminar-in-combinatorics-4007",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "16:15",
-    "endTime": "17:15",
-    "subjectCodes": [
-      "490404"
-    ]
-  },
-  {
-    "id": "directory-ucf-4027653",
-    "type": "event",
-    "title": "SBA Workshop: Federal Surplus Property Program for 8(a) and Veteran-Owned Firms",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "University of Central Florida",
-    "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4027653/sba-workshop-federal-surplus-property-program-for-8a-and-veteran-owned-firms/",
-    "directory": true,
-    "eventType": "workshop",
-    "startDate": "2026-12-09",
-    "endDate": "2026-12-09",
-    "startTime": "13:00",
-    "endTime": "16:00",
-    "venue": "National Entrepreneur Center: Venture Training Room",
-    "mode": "inPerson",
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Orlando"
-  },
-  {
     "id": "directory-mps-47635",
     "type": "event",
     "title": "ESPOS: Solar prominences: &quot;Collections of cold plasma suspended within the atmosphere (Jack Jenkins)",
@@ -180,6 +89,26 @@
     "subjectCodes": [
       "510109"
     ]
+  },
+  {
+    "id": "directory-stanford-54747100824659",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Biology Seminar Series - Christopher O. Barnes \"From structure to immunity: engineering broad antibody responses to enveloped RNA viruses\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-11",
+    "sourceUrl": "https://events.stanford.edu/event/iology-seminar-series-christopher-o-barnes-from-structure-to-immunity-engineering-broad-antibody-responses-to-enveloped-rna-viruses",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "16:00",
+    "endTime": "17:00"
   },
   {
     "id": "directory-stanford-54596302275169",
@@ -351,14 +280,14 @@
     ]
   },
   {
-    "id": "directory-ucf-4265690",
+    "id": "directory-ucf-4268658",
     "type": "event",
     "title": "Get Started in Undergraduate Research",
     "description": "See the organizer’s event page for the program and participation details.",
     "metadataLanguage": "en",
     "institution": "University of Central Florida",
     "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4265690/get-started-in-undergraduate-research/",
+    "sourceUrl": "https://events.ucf.edu/event/4268658/get-started-in-undergraduate-research/",
     "directory": true,
     "eventType": "workshop",
     "startDate": "2027-01-22",
@@ -454,27 +383,6 @@
     "city": "Göttingen"
   },
   {
-    "id": "directory-ucf-4265691",
-    "type": "event",
-    "title": "Get Started in Undergraduate Research",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "University of Central Florida",
-    "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4265691/get-started-in-undergraduate-research/",
-    "directory": true,
-    "eventType": "workshop",
-    "startDate": "2027-02-03",
-    "endDate": "2027-02-03",
-    "startTime": "14:00",
-    "endTime": "15:00",
-    "venue": "Dixon Career Development Center Building (DCDC) #140, Room #121, 4123 Pictor Lane, Orlando, Florida 32816, United States ·: 121",
-    "mode": "hybrid",
-    "subjectCodes": [
-      "390303"
-    ]
-  },
-  {
     "id": "directory-ucf-4209870",
     "type": "event",
     "title": "Research Practice Partnerships: CCIE Virtual Research Circle",
@@ -490,6 +398,27 @@
     "startTime": "12:00",
     "endTime": "13:00",
     "mode": "online"
+  },
+  {
+    "id": "directory-ucf-4268659",
+    "type": "event",
+    "title": "Get Started in Undergraduate Research",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "University of Central Florida",
+    "timezone": "America/New_York",
+    "sourceUrl": "https://events.ucf.edu/event/4268659/get-started-in-undergraduate-research/",
+    "directory": true,
+    "eventType": "workshop",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-05",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "venue": "Dixon Career Development Center Building (DCDC) #140, Room #121, 4123 Pictor Lane, Orlando, Florida 32816, United States ·: 121",
+    "mode": "hybrid",
+    "subjectCodes": [
+      "390303"
+    ]
   },
   {
     "id": "directory-stanford-54596302278243",
@@ -567,14 +496,14 @@
     ]
   },
   {
-    "id": "directory-ucf-4265692",
+    "id": "directory-ucf-4268660",
     "type": "event",
     "title": "Get Started in Undergraduate Research",
     "description": "See the organizer’s event page for the program and participation details.",
     "metadataLanguage": "en",
     "institution": "University of Central Florida",
     "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4265692/get-started-in-undergraduate-research/",
+    "sourceUrl": "https://events.ucf.edu/event/4268660/get-started-in-undergraduate-research/",
     "directory": true,
     "eventType": "workshop",
     "startDate": "2027-02-18",
@@ -626,6 +555,26 @@
     "timezone": "America/Los_Angeles",
     "startTime": "18:00",
     "endTime": "20:30"
+  },
+  {
+    "id": "directory-stanford-54747512638923",
+    "type": "event",
+    "eventType": "workshop",
+    "title": "2027 Clinical Trial Bootcamp",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-02-24",
+    "endDate": "2027-02-24",
+    "sourceUrl": "https://events.stanford.edu/event/2027-clinical-trial-bootcamp",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "12:00",
+    "endTime": "16:45"
   },
   {
     "id": "directory-mit-54664573841112",
