@@ -1,48 +1,5 @@
 [
   {
-    "id": "directory-mps-47635",
-    "type": "event",
-    "title": "ESPOS: Solar prominences: &quot;Collections of cold plasma suspended within the atmosphere (Jack Jenkins)",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Max Planck Institute for Solar System Research",
-    "timezone": "Europe/Berlin",
-    "sourceUrl": "https://www.mps.mpg.de/events/47635/3974399",
-    "directory": true,
-    "eventType": "seminar",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
-    "startTime": "11:00",
-    "endTime": "12:00",
-    "mode": "online",
-    "subjectCodes": [
-      "510108"
-    ]
-  },
-  {
-    "id": "directory-mit-54036274479875",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Symplectic Geometry Seminar",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
-    "sourceUrl": "https://calendar.mit.edu/event/symplectic-geometry-seminar-6389",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "16:30",
-    "endTime": "17:30",
-    "subjectCodes": [
-      "490402"
-    ]
-  },
-  {
     "id": "directory-stanford-54065946630880",
     "type": "event",
     "eventType": "seminar",
