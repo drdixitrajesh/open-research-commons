@@ -237,14 +237,14 @@
     ]
   },
   {
-    "id": "directory-ucf-4268658",
+    "id": "directory-ucf-4269825",
     "type": "event",
     "title": "Get Started in Undergraduate Research",
     "description": "See the organizer’s event page for the program and participation details.",
     "metadataLanguage": "en",
     "institution": "University of Central Florida",
     "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4268658/get-started-in-undergraduate-research/",
+    "sourceUrl": "https://events.ucf.edu/event/4269825/get-started-in-undergraduate-research/",
     "directory": true,
     "eventType": "workshop",
     "startDate": "2027-01-22",
@@ -280,6 +280,26 @@
     "subjectCodes": [
       "3606"
     ]
+  },
+  {
+    "id": "directory-stanford-54780467274575",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Biology Seminar Series - Ayelet Voskoboynik \"Stem Cell-Mediated Development, Aging, and Rejuvenation in a Colonial Chordate\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-01-25",
+    "endDate": "2027-01-25",
+    "sourceUrl": "https://events.stanford.edu/event/biology-seminar-series-ayelet-voskoboynik-stem-cell-mediated-development-aging-and-rejuvenation-in-a-colonial-chordate",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Palo Alto",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "16:00",
+    "endTime": "17:00"
   },
   {
     "id": "directory-stanford-54728140653575",
@@ -357,14 +377,14 @@
     "mode": "online"
   },
   {
-    "id": "directory-ucf-4268659",
+    "id": "directory-ucf-4269826",
     "type": "event",
     "title": "Get Started in Undergraduate Research",
     "description": "See the organizer’s event page for the program and participation details.",
     "metadataLanguage": "en",
     "institution": "University of Central Florida",
     "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4268659/get-started-in-undergraduate-research/",
+    "sourceUrl": "https://events.ucf.edu/event/4269826/get-started-in-undergraduate-research/",
     "directory": true,
     "eventType": "workshop",
     "startDate": "2027-02-05",
@@ -453,14 +473,14 @@
     ]
   },
   {
-    "id": "directory-ucf-4268660",
+    "id": "directory-ucf-4269827",
     "type": "event",
     "title": "Get Started in Undergraduate Research",
     "description": "See the organizer’s event page for the program and participation details.",
     "metadataLanguage": "en",
     "institution": "University of Central Florida",
     "timezone": "America/New_York",
-    "sourceUrl": "https://events.ucf.edu/event/4268660/get-started-in-undergraduate-research/",
+    "sourceUrl": "https://events.ucf.edu/event/4269827/get-started-in-undergraduate-research/",
     "directory": true,
     "eventType": "workshop",
     "startDate": "2027-02-18",

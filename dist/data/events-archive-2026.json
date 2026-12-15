@@ -994,5 +994,53 @@
     "subjectCodes": [
       "490402"
     ]
+  },
+  {
+    "id": "directory-stanford-54065946630880",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Biology Seminar Series - Andrew Ward \"Structure first approaches to vaccine design and antibody discovery\"",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "sourceUrl": "https://events.stanford.edu/event/biology-seminar-series-andrew-ward-structure-first-approaches-to-vaccine-design-and-antibody-discovery",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Palo Alto",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "16:00",
+    "endTime": "17:00",
+    "subjectCodes": [
+      "310112",
+      "3204"
+    ]
+  },
+  {
+    "id": "directory-mps-47021",
+    "type": "event",
+    "title": "PGS: The role of fragmentation in close-in planet formation around late M dwarfs (Mariana Sanchez)",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Max Planck Institute for Solar System Research",
+    "timezone": "Europe/Berlin",
+    "sourceUrl": "https://www.mps.mpg.de/events/47021/3974399",
+    "directory": true,
+    "eventType": "seminar",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "startTime": "13:00",
+    "endTime": "14:00",
+    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
+    "mode": "inPerson",
+    "countryCode": "DE",
+    "country": "Germany",
+    "city": "Göttingen",
+    "subjectCodes": [
+      "510109"
+    ]
   }
 ]
