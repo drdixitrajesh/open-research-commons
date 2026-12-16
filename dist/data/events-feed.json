@@ -1,53 +1,5 @@
 [
   {
-    "id": "directory-stanford-54065946630880",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Biology Seminar Series - Andrew Ward \"Structure first approaches to vaccine design and antibody discovery\"",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Stanford University",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "sourceUrl": "https://events.stanford.edu/event/biology-seminar-series-andrew-ward-structure-first-approaches-to-vaccine-design-and-antibody-discovery",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Palo Alto",
-    "mode": "inPerson",
-    "timezone": "America/Los_Angeles",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "subjectCodes": [
-      "310112",
-      "3204"
-    ]
-  },
-  {
-    "id": "directory-mps-47021",
-    "type": "event",
-    "title": "PGS: The role of fragmentation in close-in planet formation around late M dwarfs (Mariana Sanchez)",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Max Planck Institute for Solar System Research",
-    "timezone": "Europe/Berlin",
-    "sourceUrl": "https://www.mps.mpg.de/events/47021/3974399",
-    "directory": true,
-    "eventType": "seminar",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "startTime": "13:00",
-    "endTime": "14:00",
-    "venue": "Max-Planck-Institut für Sonnensystemforschung, Auditorium",
-    "mode": "inPerson",
-    "countryCode": "DE",
-    "country": "Germany",
-    "city": "Göttingen",
-    "subjectCodes": [
-      "510109"
-    ]
-  },
-  {
     "id": "directory-stanford-54747100824659",
     "type": "event",
     "eventType": "seminar",
@@ -211,29 +163,6 @@
     "city": "Orlando",
     "subjectCodes": [
       "4402"
-    ]
-  },
-  {
-    "id": "directory-mit-54009921775291",
-    "type": "event",
-    "eventType": "seminar",
-    "title": "Picower Special Seminar with Mark Wagner, PhD, NIH",
-    "description": "See the organizer’s event page for the program and participation details.",
-    "metadataLanguage": "en",
-    "institution": "Massachusetts Institute of Technology",
-    "startDate": "2027-01-21",
-    "endDate": "2027-01-21",
-    "sourceUrl": "https://calendar.mit.edu/event/picower-special-seminar-with-mark-wagner-phd-nih",
-    "directory": true,
-    "countryCode": "US",
-    "country": "United States",
-    "city": "Cambridge",
-    "mode": "inPerson",
-    "timezone": "America/New_York",
-    "startTime": "16:00",
-    "endTime": "17:00",
-    "subjectCodes": [
-      "3209"
     ]
   },
   {
@@ -832,5 +761,20 @@
     "timezone": "America/New_York",
     "startTime": "08:00",
     "endTime": "18:00"
+  },
+  {
+    "id": "directory-stanford-54534293203061",
+    "type": "event",
+    "eventType": "conference",
+    "title": "8th Annual Teaching Cannabis (and other drugs) Awareness & Prevention Virtual Conference: Tobacco/Nicotine, Fentanyl/Opioids, Alcohol, Hallucinogens, and other substances!",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-04-14",
+    "endDate": "2027-04-14",
+    "sourceUrl": "https://events.stanford.edu/event/8th-annual-teaching-cannabis-and-other-drugs-awareness-prevention-virtual-conference-tobacconicotine-fentanylopioids-alcohol-hallucinogens-and-other-substances",
+    "directory": true,
+    "mode": "online",
+    "timezone": "America/Los_Angeles"
   }
 ]
