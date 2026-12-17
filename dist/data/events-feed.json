@@ -739,5 +739,20 @@
     "directory": true,
     "mode": "online",
     "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": "directory-stanford-54534293206134",
+    "type": "event",
+    "eventType": "conference",
+    "title": "8th Annual Teaching Cannabis (and other drugs) Awareness & Prevention Virtual Conference: Tobacco/Nicotine, Fentanyl/Opioids, Alcohol, Hallucinogens, and other substances!",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-15",
+    "sourceUrl": "https://events.stanford.edu/event/8th-annual-teaching-cannabis-and-other-drugs-awareness-prevention-virtual-conference-tobacconicotine-fentanylopioids-alcohol-hallucinogens-and-other-substances",
+    "directory": true,
+    "mode": "online",
+    "timezone": "America/Los_Angeles"
   }
 ]
