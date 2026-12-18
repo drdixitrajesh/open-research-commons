@@ -361,6 +361,26 @@
     "mode": "online"
   },
   {
+    "id": "directory-stanford-54808182477228",
+    "type": "event",
+    "eventType": "conference",
+    "title": "PACE 2027 Annual Conference: Informing the Next Phase of California Education Governance",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-02-11",
+    "endDate": "2027-02-11",
+    "sourceUrl": "https://events.stanford.edu/event/pace-2027-annual-conference-informing-the-next-phase-of-california-education-governance",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Sacramento",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "09:00",
+    "endTime": "16:30"
+  },
+  {
     "id": "directory-ucf-4209874",
     "type": "event",
     "title": "International Engagement: CCIE Virtual Research Circle",
@@ -754,5 +774,22 @@
     "directory": true,
     "mode": "online",
     "timezone": "America/Los_Angeles"
+  },
+  {
+    "id": "directory-mit-54664792337913",
+    "type": "event",
+    "eventType": "conference",
+    "title": "HBS-MIT Sloan Technology and National Security Conference",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2027-04-16",
+    "endDate": "2027-04-16",
+    "sourceUrl": "https://calendar.mit.edu/event/hbs-mit-sloan-technology-and-national-security-conference-7595",
+    "directory": true,
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "08:00",
+    "endTime": "18:00"
   }
 ]
