@@ -306,6 +306,23 @@
     "mode": "online"
   },
   {
+    "id": "directory-stanford-54816850703155",
+    "type": "event",
+    "eventType": "seminar",
+    "title": "Ambassador Tomáš Pojar | REDS Seminar: Europe and Israel in a Contested World",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-02-04",
+    "endDate": "2027-02-04",
+    "sourceUrl": "https://events.stanford.edu/event/ambassador-tomas-pojar-reds-seminar-europe-and-israel-in-a-contested-world",
+    "directory": true,
+    "mode": "online",
+    "timezone": "America/Los_Angeles",
+    "startTime": "12:00",
+    "endTime": "13:15"
+  },
+  {
     "id": "directory-ucf-4269826",
     "type": "event",
     "title": "Get Started in Undergraduate Research",
