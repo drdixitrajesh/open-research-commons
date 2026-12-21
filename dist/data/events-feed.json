@@ -344,6 +344,26 @@
     ]
   },
   {
+    "id": "directory-stanford-54834364926433",
+    "type": "event",
+    "eventType": "workshop",
+    "title": "Documentation through Indigo: Dye as Record of Fabric Manipulations",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Stanford University",
+    "startDate": "2027-02-07",
+    "endDate": "2027-02-07",
+    "sourceUrl": "https://events.stanford.edu/event/documentation-through-indigo-dye-as-record-of-fabric-manipulations",
+    "directory": true,
+    "countryCode": "US",
+    "country": "United States",
+    "city": "Stanford",
+    "mode": "inPerson",
+    "timezone": "America/Los_Angeles",
+    "startTime": "13:00",
+    "endTime": "16:00"
+  },
+  {
     "id": "directory-stanford-54596302278243",
     "type": "event",
     "eventType": "workshop",
