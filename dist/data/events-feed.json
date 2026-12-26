@@ -828,5 +828,22 @@
     "timezone": "America/New_York",
     "startTime": "08:00",
     "endTime": "18:00"
+  },
+  {
+    "id": "directory-mit-54664827170396",
+    "type": "event",
+    "eventType": "conference",
+    "title": "MIT Sloan and HBS Latin American Business Conference",
+    "description": "See the organizer’s event page for the program and participation details.",
+    "metadataLanguage": "en",
+    "institution": "Massachusetts Institute of Technology",
+    "startDate": "2027-04-24",
+    "endDate": "2027-04-24",
+    "sourceUrl": "https://calendar.mit.edu/event/mit-sloan-and-hbs-latin-american-business-conference",
+    "directory": true,
+    "mode": "inPerson",
+    "timezone": "America/New_York",
+    "startTime": "08:00",
+    "endTime": "18:00"
   }
 ]
